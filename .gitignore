@@ -1,0 +1,6 @@
+node_modules/
+.next/
+*.node
+.env
+backend/.env
+*.env.local
